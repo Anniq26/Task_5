@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header Styles */
+
+header {
+  max-width: 1640px;
+  margin: 52px 140px 59px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+
+  nav {
+    max-width: 805px;
+
+    li {
+      display: inline-block;
+      list-style: none;
+      margin-right: 50px;
+
+      a {
+        text-align: left;
+        font-family: Archy EDT;
+        letter-spacing: 0.2px;
+        color: #707070;
+        font-size: 20px;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .search {
+    width: 20px;
+    height: auto;
+  }
+}
+
+/* main styles */
+main {
+  max-width: 1640px;
+  margin: 0 140px;
+  text-align: center;
+  vertical-align: center;
+  margin-bottom: 68px;
+
+  .main-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+/* main section */
+section {
+  margin-top: 138px;
+  text-align: start;
+
+  h2 {
+    text-align: left;
+    font-family: Archy EDT;
+    letter-spacing: 0.4px;
+    font-size: 40px;
+    color: #707070;
+    opacity: 1;
+    margin-bottom: 70px;
+  }
+
+  /* articles */
+  .articles-wrapper {
+    text-align: center;
+    width: 100%;
+  }
+  article {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 56px;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+
+    /* card styles */
+    .card {
+      list-style: none;
+      max-width: 483px;
+      max-height: 563px;
+      display: inline-block;
+      box-shadow: 0px 3px 6px #00000029;
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      /* card content */
+      li {
+        padding: 10px;
+
+        h3 {
+          text-align: left;
+          font-style: Archy EDT;
+          letter-spacing: 0.3px;
+          color: #707070;
+          font-weight: bold;
+          opacity: 1;
+          font-size: 30px;
+          margin-top: 20px;
+          margin-bottom: 33px;
+        }
+
+        p {
+          text-align: left;
+          font-style: Zapf Dingbats;
+          font-size: 18px;
+          letter-spacing: 0px;
+          color: #707070;
+          opacity: 1;
+          margin-bottom: 73px;
+        }
+
+        .more {
+          display: block;
+          text-align: end;
+          margin-bottom: 35px;
+          font-family: Archy EDT;
+          font-size: 24px;
+          font-weight: bold;
+          text-decoration: none;
+          color: #707070;
+          opacity: 1;
+        }
+      }
+    }
+  }
+}
+
+/* load more button */
+.load-more {
+  font-size: 30px;
+  font-family: Archy EDT;
+  letter-spacing: 0.3px;
+  font-weight: bold;
+  color: #707070;
+  opacity: 1;
+  text-decoration: none;
+  background-color: transparent;
+  border: 0px;
+  border-bottom: solid 1px #707070a8;
+  margin: 56px 0 53px;
+}
+
+/* footer  */
+footer {
+  max-width: 100%;
+  height: auto;
+  background-color: #2e2e2e;
+  padding: 56px 140px 55px;
+  margin: 0 auto;
+  vertical-align: center;
+  text-align: justify;
+
+  .footer-logo {
+    width: 122px;
+    height: 95px;
+  }
+
+  li {
+    list-style: none;
+
+    a {
+      text-decoration: none;
+    }
+  }
+}
+
+.contact-wrapper,
+.address-wrapper,
+.social-wrapper {
+  display: inline-block;
+  text-align: justify;
+
+  h3 {
+    font-size: 20px;
+    font-family: Archy EDT;
+    letter-spacing: 0.2px;
+    color: #f2f2f2;
+  }
+
+  a,
+  p {
+    font-size: 13px;
+    font-family: Archy EDT;
+    letter-spacing: 0.2px;
+    color: #f2f2f2;
+  }
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  margin-right: 34px;
+}
+
+footer::after {
+  content: "";
+  display: inline-block;
+  width: 100%;
+}
